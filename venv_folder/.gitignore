@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Training artifacts
+backend/runs/
+backend/data/datasets/**/labels/*.cache
+
+# Large model weights (optional to version)
+backend/models/*.pt
+!backend/models/weapon_best.pt
+!backend/models/yolov8n.pt
+
+# Frontend build output (future)
+frontend/dist/
+
+# Logs
+backend/logs/*.log
